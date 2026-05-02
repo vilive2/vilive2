@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there, I'm Vivek 👋
 
-<!--
-**vilive2/vilive2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a competitive programmer and software developer. Here is where you can find my ratings and profiles across various platforms.
 
-Here are some ideas to get you started:
+## 🚀 Competitive Programming Profiles
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+| Platform | Profile Link |
+| :--- | :--- |
+| **CodeForces** | [@vivan](https://codeforces.com/profile/vivan) |
+| **CodeChef** | [@viv_an](https://www.codechef.com/users/viv_an) |
+| **LeetCode** | [@_vivan](https://leetcode.com/u/_vivan) |
+
+### 🛠️ Other Platforms
+*   **AtCoder**: [bodocoder](https://atcoder.jp/users/bodocoder)
+*   **HackerRank**: [bodocoder](https://www.hackerrank.com/bodocoder)
+*   **
