@@ -12,6 +12,6 @@ I'm a competitive programmer and software developer. Here is where you can find 
 | **LeetCode** | [@_vivan](https://leetcode.com/u/_vivan) |
 
 ### 🛠️ Other Platforms
-*   **AtCoder**: [bodocoder](https://atcoder.jp/users/vilive)
-*   **HackerRank**: [bodocoder](https://www.hackerrank.com/_vivan)
+*   **AtCoder**: [vilive](https://atcoder.jp/users/vilive)
+*   **HackerRank**: [_vivan](https://www.hackerrank.com/_vivan)
 *   **
